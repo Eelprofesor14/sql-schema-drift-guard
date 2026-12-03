@@ -1,0 +1,37 @@
+{
+  "python_version": "3.15.2",
+  "scales": [
+    {
+      "tables": 100,
+      "sql_bytes_pair": 45714,
+      "avg_ms": 60.05,
+      "min_ms": 54.33,
+      "tables_per_sec": 1665.4,
+      "findings_detected": 4
+    },
+    {
+      "tables": 500,
+      "sql_bytes_pair": 231353,
+      "avg_ms": 295.37,
+      "min_ms": 285.63,
+      "tables_per_sec": 1692.8,
+      "findings_detected": 14
+    },
+    {
+      "tables": 2000,
+      "sql_bytes_pair": 933338,
+      "avg_ms": 1166.61,
+      "min_ms": 1111.6,
+      "tables_per_sec": 1714.4,
+      "findings_detected": 52
+    },
+    {
+      "tables": 5000,
+      "sql_bytes_pair": 2343284,
+      "avg_ms": 3069.59,
+      "min_ms": 2861.81,
+      "tables_per_sec": 1628.9,
+      "findings_detected": 129
+    }
+  ]
+}
